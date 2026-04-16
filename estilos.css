@@ -1,0 +1,114 @@
+/* Estilo general */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #dcdcdc;
+    margin: 0;
+    text-align: center; /* CENTRA TODO */
+}
+
+/* Contenedor principal */
+.contenedor1 {
+    width: 95%;
+    margin: auto;
+}
+
+/* Encabezado */
+header {
+    background-color: orange;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+/* Menú */
+nav {
+    background-color: #2ecc71;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    margin: 0;
+}
+
+nav li {
+    margin: 0 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* Contenido central */
+.contenido-central {
+    display: flex;
+    gap: 10px;
+}
+
+/* Sección principal */
+section {
+    width: 70%;
+    background-color: #777;
+    padding: 15px;
+    border-radius: 10px;
+    color: white;
+}
+
+/* Artículos */
+article {
+    background-color: #8bc34a;
+    color: black;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+}
+
+/* Barra lateral */
+aside {
+    width: 30%;
+    background-color: #3498db;
+    padding: 15px;
+    border-radius: 10px;
+    color: white;
+}
+
+/* Buscador */
+.buscador input {
+    width: 100%;
+    padding: 6px;
+    margin: 5px 0;
+    border: none;
+    border-radius: 5px;
+}
+
+.buscador button {
+    width: 100%;
+    padding: 8px;
+    background-color: #1e6fa8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.buscador button:hover {
+    background-color: #155d8a;
+}
+
+/* Footer */
+footer {
+    background-color: orange;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
